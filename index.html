@@ -1,0 +1,1529 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexora Technology - Digital Solutions & Enterprise Innovation</title>
+    <meta name="description" content="81 produk dan layanan digital terlengkap untuk transformasi bisnis Anda. Dari software custom, cloud solutions, hingga AI-powered analytics.">
+    
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'GA_MEASUREMENT_ID');
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #002F59;
+            --secondary: #005947;
+            --light: #f5f7fa;
+            --white: #ffffff;
+            --text-primary: #1f2937;
+            --text-secondary: #6b7280;
+            --border: #e5e7eb;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: var(--text-primary);
+            background: var(--light);
+        }
+
+        /* Header & Navigation */
+        header {
+            background: var(--white);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 8px rgba(0,47,89,0.08);
+        }
+
+        nav {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 1.5rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+            font-size: 20px;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-weight: bold;
+            font-size: 24px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-primary);
+            font-weight: 500;
+            transition: color 0.3s;
+            cursor: pointer;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: var(--white);
+            padding: 10px 24px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+            font-size: 14px;
+        }
+
+        .btn-primary:hover {
+            background: var(--secondary);
+            transform: scale(1.05);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, #003D6B 100%);
+            color: var(--white);
+            padding: 6rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+            line-height: 1.6;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-secondary {
+            background: rgba(255,255,255,0.2);
+            color: var(--white);
+            padding: 12px 28px;
+            border: 1px solid rgba(255,255,255,0.3);
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255,255,255,0.3);
+        }
+
+        /* Search Bar */
+        .search-section {
+            max-width: 1400px;
+            margin: -2rem auto 3rem;
+            padding: 0 2rem;
+            position: relative;
+            z-index: 10;
+        }
+
+        .search-box {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0,47,89,0.12);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .search-box {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .search-input {
+            padding: 12px 16px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font-size: 14px;
+            width: 100%;
+        }
+
+        .search-input:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(0,47,89,0.1);
+        }
+
+        select {
+            padding: 12px 16px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        /* Products Grid */
+        .products-section {
+            max-width: 1400px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 2.5rem;
+            padding-bottom: 1rem;
+        }
+
+        .section-divider {
+            width: 4px;
+            height: 32px;
+            background: var(--primary);
+            border-radius: 2px;
+        }
+
+        .section-divider.secondary {
+            background: var(--secondary);
+        }
+
+        .section-header h2 {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .section-header h2.secondary {
+            color: var(--secondary);
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+            margin-bottom: 4rem;
+        }
+
+        .product-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1.5rem;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .product-card:hover {
+            box-shadow: 0 12px 32px rgba(0,47,89,0.12);
+            transform: translateY(-4px);
+        }
+
+        .product-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            margin-bottom: 1rem;
+            color: var(--white);
+        }
+
+        .product-card h3 {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.3rem;
+        }
+
+        .product-card .category {
+            font-size: 12px;
+            color: var(--secondary);
+            font-weight: 600;
+            margin-bottom: 0.8rem;
+        }
+
+        .product-card p {
+            font-size: 13px;
+            color: var(--text-secondary);
+            line-height: 1.5;
+            margin-bottom: 1rem;
+        }
+
+        .product-tags {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+
+        .tag {
+            font-size: 11px;
+            background: #f0f4ff;
+            color: var(--primary);
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.5);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 2rem;
+            max-width: 600px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+            position: relative;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: var(--light);
+            border: none;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-close:hover {
+            background: var(--border);
+        }
+
+        /* Pricing Section */
+        .pricing-section {
+            background: var(--light);
+            padding: 4rem 2rem;
+            margin-top: 4rem;
+        }
+
+        .pricing-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .pricing-card {
+            background: var(--white);
+            border: 2px solid var(--border);
+            border-radius: 12px;
+            padding: 2rem;
+            position: relative;
+            transition: all 0.3s;
+        }
+
+        .pricing-card.featured {
+            border-color: var(--primary);
+            transform: scale(1.05);
+        }
+
+        .pricing-card:hover {
+            box-shadow: 0 12px 32px rgba(0,47,89,0.12);
+        }
+
+        .badge {
+            position: absolute;
+            top: -12px;
+            left: 20px;
+            background: var(--primary);
+            color: var(--white);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .pricing-card h3 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .pricing-card .price {
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--primary);
+            margin: 1rem 0;
+        }
+
+        .pricing-features {
+            list-style: none;
+            margin: 2rem 0;
+        }
+
+        .pricing-features li {
+            padding: 0.8rem 0;
+            border-bottom: 1px solid var(--border);
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+
+        .pricing-features li:before {
+            content: "✓ ";
+            color: var(--secondary);
+            font-weight: bold;
+            margin-right: 8px;
+        }
+
+        /* Testimonials */
+        .testimonials-section {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .testimonial-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 2rem;
+            position: relative;
+        }
+
+        .stars {
+            color: #fbbf24;
+            margin-bottom: 1rem;
+            font-size: 16px;
+        }
+
+        .testimonial-card p {
+            font-size: 14px;
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--primary);
+            font-size: 14px;
+        }
+
+        .testimonial-role {
+            font-size: 12px;
+            color: var(--text-secondary);
+        }
+
+        /* About Section */
+        .about-section {
+            background: linear-gradient(135deg, var(--primary) 0%, #003D6B 100%);
+            color: var(--white);
+            padding: 4rem 2rem;
+        }
+
+        .about-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            margin-bottom: 4rem;
+            align-items: center;
+        }
+
+        @media (max-width: 768px) {
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .about-content h2 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-content p {
+            font-size: 16px;
+            line-height: 1.8;
+            opacity: 0.95;
+            margin-bottom: 1rem;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .team-card {
+            background: rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.2);
+            border-radius: 12px;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .team-avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.2);
+            margin: 0 auto 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            color: var(--white);
+        }
+
+        .team-card h3 {
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 0.3rem;
+        }
+
+        .team-card p {
+            font-size: 13px;
+            opacity: 0.85;
+        }
+
+        /* Blog Section */
+        .blog-section {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .blog-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: all 0.3s;
+        }
+
+        .blog-card:hover {
+            box-shadow: 0 12px 32px rgba(0,47,89,0.12);
+            transform: translateY(-4px);
+        }
+
+        .blog-image {
+            width: 100%;
+            height: 180px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+            color: var(--white);
+        }
+
+        .blog-content {
+            padding: 1.5rem;
+        }
+
+        .blog-date {
+            font-size: 12px;
+            color: var(--secondary);
+            font-weight: 600;
+        }
+
+        .blog-card h3 {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--primary);
+            margin: 0.5rem 0;
+        }
+
+        .blog-card p {
+            font-size: 13px;
+            color: var(--text-secondary);
+            line-height: 1.5;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: var(--light);
+            padding: 4rem 2rem;
+        }
+
+        .contact-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            font-size: 14px;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font-size: 14px;
+            font-family: inherit;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(0,47,89,0.1);
+        }
+
+        .form-checkbox {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 1rem;
+        }
+
+        .form-checkbox input {
+            width: auto;
+        }
+
+        .form-checkbox label {
+            margin: 0;
+        }
+
+        .btn-submit {
+            width: 100%;
+            padding: 14px;
+            background: var(--primary);
+            color: var(--white);
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-size: 16px;
+        }
+
+        .btn-submit:hover {
+            background: var(--secondary);
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: var(--white);
+            padding: 3.5rem 2rem;
+            border-radius: 16px;
+            text-align: center;
+            margin: 4rem 2rem;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-section h2 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .cta-section p {
+            font-size: 16px;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary);
+            color: var(--white);
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            text-align: left;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a {
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: var(--white);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.2);
+            padding-top: 2rem;
+            text-align: center;
+            font-size: 13px;
+            opacity: 0.8;
+        }
+
+        /* Utilities */
+        .hidden {
+            display: none !important;
+        }
+
+        .alert {
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            font-size: 14px;
+        }
+
+        .alert-success {
+            background: #d1fae5;
+            color: #065f46;
+            border: 1px solid #a7f3d0;
+        }
+
+        .alert-error {
+            background: #fee2e2;
+            color: #991b1b;
+            border: 1px solid #fecaca;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            nav ul {
+                gap: 1rem;
+                font-size: 14px;
+            }
+
+            .search-box {
+                grid-template-columns: 1fr;
+            }
+
+            .about-content {
+                gap: 2rem;
+            }
+
+            .cta-section {
+                margin: 4rem 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="#home" class="logo" onclick="showSection('home')">
+                <div class="logo-icon">N</div>
+                <span>NEXORA</span>
+            </a>
+            <ul>
+                <li><a onclick="showSection('home')">Home</a></li>
+                <li><a onclick="showSection('products')">Produk</a></li>
+                <li><a onclick="showSection('pricing')">Pricing</a></li>
+                <li><a onclick="showSection('about')">Tentang</a></li>
+                <li><a onclick="showSection('blog')">Blog</a></li>
+                <li><a onclick="showSection('contact')" class="btn-primary">Hubungi Kami</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Solusi Digital Terlengkap untuk Transformasi Bisnis</h1>
+            <p>81 Produk & Layanan Komprehensif - Dari Software Custom hingga Enterprise Consulting. Semua yang Anda butuhkan dalam satu partner terpercaya.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="showSection('products')">Lihat Semua Produk</button>
+                <button class="btn-secondary" onclick="showSection('contact')">Minta Konsultasi</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search & Filter -->
+    <section class="search-section" id="search-section">
+        <div class="search-box">
+            <input type="text" id="searchInput" class="search-input" placeholder="Cari produk..." onkeyup="filterProducts()">
+            <select id="categoryFilter" class="search-input" onchange="filterProducts()">
+                <option value="">Semua Kategori</option>
+                <option value="Digital Solutions">Digital Solutions</option>
+                <option value="Enterprise Integration">Enterprise Integration</option>
+                <option value="Data Intelligence">Data Intelligence</option>
+                <option value="IT Consultancy">IT Consultancy</option>
+            </select>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section">
+        <!-- Category A -->
+        <div class="section-header">
+            <div class="section-divider"></div>
+            <h2>A. Digital Solutions - Custom Software & Web Development</h2>
+        </div>
+        <div class="products-grid" id="productsGrid-A"></div>
+
+        <!-- Category B -->
+        <div class="section-header" style="margin-top: 3rem;">
+            <div class="section-divider secondary"></div>
+            <h2 class="secondary">B. Enterprise System Integration & Governance</h2>
+        </div>
+        <div class="products-grid" id="productsGrid-B"></div>
+
+        <!-- Category C -->
+        <div class="section-header" style="margin-top: 3rem;">
+            <div class="section-divider"></div>
+            <h2>C. Data Intelligence & Automation</h2>
+        </div>
+        <div class="products-grid" id="productsGrid-C"></div>
+
+        <!-- Category D -->
+        <div class="section-header" style="margin-top: 3rem;">
+            <div class="section-divider secondary"></div>
+            <h2 class="secondary">D. IT Consultancy & Services</h2>
+        </div>
+        <div class="products-grid" id="productsGrid-D"></div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing-section hidden">
+        <div class="pricing-container">
+            <div class="section-header">
+                <div class="section-divider"></div>
+                <h2>Pricing Plans</h2>
+            </div>
+            <div class="pricing-grid" id="pricingGrid"></div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section hidden">
+        <div class="section-header">
+            <div class="section-divider secondary"></div>
+            <h2 class="secondary">Testimonial & Case Studies</h2>
+        </div>
+        <div class="testimonials-grid" id="testimonialsGrid"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section hidden">
+        <div class="about-container">
+            <div class="section-header">
+                <div class="section-divider secondary"></div>
+                <h2 class="secondary">Tentang Nexora Technology</h2>
+            </div>
+            <div class="about-content">
+                <div>
+                    <h2>Visi & Misi Kami</h2>
+                    <p><strong>Visi:</strong> Menjadi premier strategic Extended IT Partner di Indonesia, memberdayakan organisasi untuk mencapai operational excellence, risk management yang robust, dan pertumbuhan bisnis berkelanjutan melalui digital transformation berdampak tinggi.</p>
+                    <p><strong>Misi:</strong> Menginventasikan solusi teknologi adaptif yang custom-tailored, menggerakkan core business processes melalui digitalisasi efektif, mendeliverkan sistem informasi yang secure & scalable, serta memberikan continuous technical assistance dan strategic consulting.</p>
+                </div>
+                <div>
+                    <h2>Keunggulan Kami</h2>
+                    <ul style="margin-left: 1.5rem; opacity: 0.95;">
+                        <li style="margin-bottom: 0.8rem;">✓ 81 Produk & Layanan Komprehensif</li>
+                        <li style="margin-bottom: 0.8rem;">✓ Tim Expert Berpengalaman 10+ Tahun</li>
+                        <li style="margin-bottom: 0.8rem;">✓ Implementasi Proven di 100+ Klien</li>
+                        <li style="margin-bottom: 0.8rem;">✓ Dukungan 24/7 & Aftercare Terjamin</li>
+                        <li style="margin-bottom: 0.8rem;">✓ Teknologi Terdepan & Best Practices</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div>
+                <h2 style="margin-top: 2rem; margin-bottom: 2rem;">Tim Leadership</h2>
+                <div class="team-grid">
+                    <div class="team-card">
+                        <div class="team-avatar">👨‍💼</div>
+                        <h3>Budi Hartanto</h3>
+                        <p>CEO & Founder</p>
+                        <p style="font-size: 12px; margin-top: 0.5rem;">20+ years IT Transformation</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-avatar">👩‍💼</div>
+                        <h3>Siti Nurhaliza</h3>
+                        <p>CTO & Head of Innovation</p>
+                        <p style="font-size: 12px; margin-top: 0.5rem;">Cloud & AI Expert</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-avatar">👨‍💻</div>
+                        <h3>Rendra Wijaya</h3>
+                        <p>VP of Sales & Partnership</p>
+                        <p style="font-size: 12px; margin-top: 0.5rem;">Enterprise Sales Leader</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog-section hidden">
+        <div class="section-header">
+            <div class="section-divider"></div>
+            <h2>Blog & Resources</h2>
+        </div>
+        <div class="blog-grid" id="blogGrid"></div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section hidden">
+        <div class="contact-container">
+            <div class="section-header">
+                <div class="section-divider secondary"></div>
+                <h2 class="secondary">Hubungi Kami</h2>
+            </div>
+            <div id="alertContainer"></div>
+            <form id="contactForm" onsubmit="submitForm(event)">
+                <div class="form-group">
+                    <label for="name">Nama Lengkap *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">No. Telepon *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="company">Nama Perusahaan</label>
+                    <input type="text" id="company" name="company">
+                </div>
+                <div class="form-group">
+                    <label for="subject">Topik Konsultasi *</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">-- Pilih Topik --</option>
+                        <option value="erp">ERP Implementation</option>
+                        <option value="digital-transformation">Digital Transformation</option>
+                        <option value="data-analytics">Data Analytics</option>
+                        <option value="cloud-migration">Cloud Migration</option>
+                        <option value="custom-development">Custom Development</option>
+                        <option value="other">Lainnya</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Pesan *</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                <div class="form-checkbox">
+                    <input type="checkbox" id="agree" name="agree" required>
+                    <label for="agree">Saya setuju dengan kebijakan privasi</label>
+                </div>
+                <button type="submit" class="btn-submit">Kirim Pesan</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <h2>Siap untuk Transformasi Digital?</h2>
+        <p>Konsultasikan kebutuhan bisnis Anda dengan tim expert Nexora Technology hari ini juga.</p>
+        <button class="btn-primary" onclick="showSection('contact')">Hubungi Kami Sekarang</button>
+    </section>
+
+    <!-- Product Detail Modal -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Tentang</h4>
+                <ul>
+                    <li><a href="#about" onclick="showSection('about')">Tentang Kami</a></li>
+                    <li><a href="#blog" onclick="showSection('blog')">Blog</a></li>
+                    <li><a href="#contact" onclick="showSection('contact')">Kontak</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Layanan</h4>
+                <ul>
+                    <li><a href="#products" onclick="showSection('products')">Produk</a></li>
+                    <li><a href="#pricing" onclick="showSection('pricing')">Pricing</a></li>
+                    <li><a href="#contact" onclick="showSection('contact')">Konsultasi</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Kontak</h4>
+                <ul>
+                    <li><a href="mailto:hello@nexora-technology.id">hello@nexora-technology.id</a></li>
+                    <li><a href="tel:+62123456789">+62 (123) 456-789</a></li>
+                    <li><a href="#">www.nexora-technology.id</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 PT. Nexora Teknologi Nusantara. All rights reserved. | Privacy Policy | Terms of Service</p>
+        </div>
+    </footer>
+
+    <script>
+        // Product Data - Complete 81 Products
+        const products = {
+            A: [
+                { name: 'Nexora ERP 360', category: 'Digital Solutions', icon: '📊', desc: 'Sistem terintegrasi untuk finance, procurement, inventory, operations dan reporting.' },
+                { name: 'Moneyku', category: 'Digital Solutions', icon: '💰', desc: 'Kelola pembukuan, budgeting, cash flow dan financial reporting dengan mudah.' },
+                { name: 'Mahya HRIS', category: 'Digital Solutions', icon: '👥', desc: 'Employee, payroll, attendance dan performance management.' },
+                { name: 'SOURCIA', category: 'Digital Solutions', icon: '🛒', desc: 'Digital procurement dan purchasing workflow otomatis.' },
+                { name: 'AssetMind', category: 'Digital Solutions', icon: '🏢', desc: 'Track dan manage company assets lifecycle.' },
+                { name: 'TIMELINE MASTER', category: 'Digital Solutions', icon: '📅', desc: 'Project planning, execution dan monitoring.' },
+                { name: 'INSIGHTPLEX', category: 'Digital Solutions', icon: '📈', desc: 'Centralized operational dan management reporting.' },
+                { name: 'APPERA', category: 'Digital Solutions', icon: '📱', desc: 'Native atau cross-platform mobile apps.' },
+                { name: 'EXPENSIGHT', category: 'Digital Solutions', icon: '💳', desc: 'Claim/reimburse expenses dengan OCR.' },
+                { name: 'PLATFORMIX', category: 'Digital Solutions', icon: '🌐', desc: 'Business web-based applications.' },
+                { name: 'BRANDING HUB', category: 'Digital Solutions', icon: '🎨', desc: 'Corporate websites, intranet dan portals.' },
+                { name: 'HANDARIA', category: 'Digital Solutions', icon: '🏪', desc: 'Multi-vendor marketplace solution.' },
+                { name: 'SELLIX', category: 'Digital Solutions', icon: '🛍️', desc: 'Online store dan transaction platform.' },
+                { name: 'NUBETECH', category: 'Digital Solutions', icon: '☁️', desc: 'Subscription-based software platform.' },
+                { name: 'SERVIX', category: 'Digital Solutions', icon: '👨‍💼', desc: 'Portal untuk customer requests dan services.' },
+                { name: 'VENDORA CONNECT', category: 'Digital Solutions', icon: '🤝', desc: 'Supplier collaboration dan management portal.' },
+                { name: 'REALTIME PULSE', category: 'Digital Solutions', icon: '📊', desc: 'Real-time monitoring dan reporting dashboards.' },
+                { name: 'HEALTHIX (HIS)', category: 'Digital Solutions', icon: '🏥', desc: 'Tailored systems untuk healthcare industry.' }
+            ],
+            B: [
+                { name: 'ERP Implementation & Customization', category: 'Enterprise Integration', icon: '⚙️', desc: 'ERP deployment, configuration dan process alignment.' },
+                { name: 'Enterprise System Integration', category: 'Enterprise Integration', icon: '🔗', desc: 'Integrasi multiple business systems seamlessly.' },
+                { name: 'API Management & Integration', category: 'Enterprise Integration', icon: '🔐', desc: 'API gateway dan integration services.' },
+                { name: 'Middleware Solutions', category: 'Enterprise Integration', icon: '🏗️', desc: 'Data exchange layer between applications.' },
+                { name: 'Financial Governance System', category: 'Enterprise Integration', icon: '💼', desc: 'Controls dan governance untuk finance processes.' },
+                { name: 'E-Procurement System', category: 'Enterprise Integration', icon: '🛒', desc: 'Digital procurement management system.' },
+                { name: 'Vendor Management System', category: 'Enterprise Integration', icon: '🤝', desc: 'Manage supplier lifecycle dan performance.' },
+                { name: 'Asset Governance System', category: 'Enterprise Integration', icon: '🏢', desc: 'Governance dan compliance of assets.' },
+                { name: 'HR Governance System', category: 'Enterprise Integration', icon: '👥', desc: 'Governance of workforce policies dan controls.' },
+                { name: 'Identity & Access Management (IAM)', category: 'Enterprise Integration', icon: '🔐', desc: 'User authentication dan access control.' },
+                { name: 'Workflow Automation System', category: 'Enterprise Integration', icon: '🔄', desc: 'Digital workflow dan process orchestration.' },
+                { name: 'Digital Approval System', category: 'Enterprise Integration', icon: '✅', desc: 'Electronic approval workflows.' },
+                { name: 'Document Management System (DMS)', category: 'Enterprise Integration', icon: '📄', desc: 'Central document repository dan controls.' },
+                { name: 'Compliance Management System', category: 'Enterprise Integration', icon: '⚖️', desc: 'Compliance tracking dan reporting.' },
+                { name: 'Master Data Management (MDM)', category: 'Enterprise Integration', icon: '🎯', desc: 'Single source of truth untuk critical data.' },
+                { name: 'Data Governance Platform', category: 'Enterprise Integration', icon: '🛡️', desc: 'Policies, ownership dan data controls.' },
+                { name: 'Audit Trail System', category: 'Enterprise Integration', icon: '📝', desc: 'System activity logging dan traceability.' },
+                { name: 'Internal Control System', category: 'Enterprise Integration', icon: '✓', desc: 'Internal controls dan risk management.' }
+            ],
+            C: [
+                { name: 'INTELLIDASH', category: 'Data Intelligence', icon: '📊', desc: 'Dashboard interaktif untuk analisis data.' },
+                { name: 'EXECVIEW', category: 'Data Intelligence', icon: '👔', desc: 'Dashboard khusus manajemen dan direksi.' },
+                { name: 'KPILIVE', category: 'Data Intelligence', icon: '📈', desc: 'Monitoring KPI dan performa organisasi real-time.' },
+                { name: 'OPDASH', category: 'Data Intelligence', icon: '⚙️', desc: 'Monitoring aktivitas operasional harian.' },
+                { name: 'DATAHUB', category: 'Data Intelligence', icon: '🏢', desc: 'Repositori data terpusat untuk analisis.' },
+                { name: 'DATALAKE PRO', category: 'Data Intelligence', icon: '💾', desc: 'Penyimpanan data skala besar untuk analitik.' },
+                { name: 'VISUALIX', category: 'Data Intelligence', icon: '🎨', desc: 'Visualisasi data interaktif dan eksploratif.' },
+                { name: 'REPORTORIA', category: 'Data Intelligence', icon: '📋', desc: 'Sistem pelaporan dan analisis bisnis.' },
+                { name: 'PREDICTORA', category: 'Data Intelligence', icon: '🔮', desc: 'Analisis prediktif berbasis data historis.' },
+                { name: 'PROPHETICA', category: 'Data Intelligence', icon: '📊', desc: 'Prediksi penjualan, anggaran, dan kebutuhan.' },
+                { name: 'TRENDIX', category: 'Data Intelligence', icon: '📈', desc: 'Analisis tren dan pola data.' },
+                { name: 'DATABRIDGE', category: 'Data Intelligence', icon: '🔗', desc: 'Integrasi data dari berbagai sumber.' },
+                { name: 'PIPELINETECH', category: 'Data Intelligence', icon: '⚙️', desc: 'Otomatisasi ekstraksi, transformasi, loading.' },
+                { name: 'AIMINION', category: 'Data Intelligence', icon: '🤖', desc: 'Asisten AI untuk operasional bisnis.' },
+                { name: 'COPILOT PRO', category: 'Data Intelligence', icon: '🤖', desc: 'AI pendamping pengguna dalam aplikasi bisnis.' },
+                { name: 'DOCWHIZ', category: 'Data Intelligence', icon: '📄', desc: 'Otomatisasi ekstraksi data dokumen.' },
+                { name: 'SMARTFLOW', category: 'Data Intelligence', icon: '⚡', desc: 'Otomasi proses bisnis berbasis AI.' },
+                { name: 'REPORTAUTO', category: 'Data Intelligence', icon: '📰', desc: 'Pembuatan laporan otomatis berkala.' },
+                { name: 'ALERTIX', category: 'Data Intelligence', icon: '🔔', desc: 'Sistem notifikasi otomatis berdasarkan kondisi.' },
+                { name: 'DATAPURITY', category: 'Data Intelligence', icon: '✨', desc: 'Validasi, cleansing, monitoring kualitas data.' }
+            ],
+            D: [
+                { name: 'MASTERPLAN', category: 'IT Consultancy', icon: '🗺️', desc: 'Penyusunan strategi dan roadmap TI organisasi.' },
+                { name: 'STRATIX', category: 'IT Consultancy', icon: '🎯', desc: 'Penyusunan arah pengembangan TI jangka panjang.' },
+                { name: 'DIGITTRANSFORM', category: 'IT Consultancy', icon: '🚀', desc: 'Pendampingan transformasi digital organisasi.' },
+                { name: 'BPASSESS', category: 'IT Consultancy', icon: '📋', desc: 'Analisis dan evaluasi proses bisnis.' },
+                { name: 'PROCESSFORGE', category: 'IT Consultancy', icon: '🔧', desc: 'Redesain proses bisnis untuk efisiensi.' },
+                { name: 'ARCHASSESS', category: 'IT Consultancy', icon: '🏗️', desc: 'Evaluasi arsitektur aplikasi dan infrastruktur.' },
+                { name: 'TECHARCH', category: 'IT Consultancy', icon: '⚡', desc: 'Review arsitektur teknologi existing.' },
+                { name: 'PMOVIA', category: 'IT Consultancy', icon: '📊', desc: 'Pendampingan manajemen proyek TI.' },
+                { name: 'GOVTECH', category: 'IT Consultancy', icon: '🎯', desc: 'Penyusunan tata kelola TI.' },
+                { name: 'GOVASSESS', category: 'IT Consultancy', icon: '✓', desc: 'Evaluasi tingkat kematangan tata kelola TI.' },
+                { name: 'AUDITTECH', category: 'IT Consultancy', icon: '🔍', desc: 'Audit aplikasi, infrastruktur, dan kontrol TI.' },
+                { name: 'SYSHEALTH', category: 'IT Consultancy', icon: '💊', desc: 'Penilaian kondisi sistem dan rekomendasi.' },
+                { name: 'CYBERGUARD', category: 'IT Consultancy', icon: '🔐', desc: 'Evaluasi keamanan siber dan risiko TI.' },
+                { name: 'RISKORA', category: 'IT Consultancy', icon: '⚠️', desc: 'Pendampingan manajemen risiko teknologi.' },
+                { name: 'CLOUDREADY', category: 'IT Consultancy', icon: '☁️', desc: 'Evaluasi kesiapan migrasi ke cloud.' },
+                { name: 'CLOUDMIGRATE', category: 'IT Consultancy', icon: '🚀', desc: 'Konsultasi dan perencanaan migrasi cloud.' },
+                { name: 'APPCARE', category: 'IT Consultancy', icon: '📱', desc: 'Pengelolaan aplikasi pasca implementasi.' },
+                { name: 'APPENHANCE', category: 'IT Consultancy', icon: '✨', desc: 'Perbaikan dan pengembangan lanjutan aplikasi.' },
+                { name: 'SUPPORTIX', category: 'IT Consultancy', icon: '🛟', desc: 'Layanan helpdesk dan dukungan teknis 24/7.' },
+                { name: 'MONITORIX', category: 'IT Consultancy', icon: '📊', desc: 'Monitoring performa dan availability sistem.' },
+                { name: 'SOPCRAFT', category: 'IT Consultancy', icon: '📝', desc: 'Penyusunan SOP operasional TI dan bisnis.' },
+                { name: 'DOCTECH', category: 'IT Consultancy', icon: '📚', desc: 'Penyusunan dokumentasi teknis dan pengguna.' },
+                { name: 'KNOWTRANSFER', category: 'IT Consultancy', icon: '🎓', desc: 'Transfer knowledge kepada tim internal.' },
+                { name: 'TRAINADOPT', category: 'IT Consultancy', icon: '👨‍🎓', desc: 'Pelatihan pengguna dan change management.' },
+                { name: 'IMPROVECYCLE', category: 'IT Consultancy', icon: '🔄', desc: 'Program evaluasi dan optimasi berkelanjutan.' }
+            ]
+        };
+
+        // Pricing Plans Data
+        const pricingPlans = [
+            {
+                name: 'Starter',
+                price: 'IDR 5M',
+                period: '/bulan',
+                desc: 'Untuk startup dan small business',
+                features: [
+                    'Akses hingga 5 Produk',
+                    'Support via Email',
+                    '1 Jam Konsultasi/bulan',
+                    'Update Berkala',
+                    'Community Access'
+                ],
+                cta: 'Mulai Sekarang'
+            },
+            {
+                name: 'Professional',
+                price: 'IDR 15M',
+                period: '/bulan',
+                desc: 'Untuk mid-size enterprise',
+                features: [
+                    'Akses hingga 15 Produk',
+                    'Priority Email & Phone Support',
+                    '8 Jam Konsultasi/bulan',
+                    'Custom Integration',
+                    'Training & Onboarding',
+                    'SLA Guarantee 99.5%'
+                ],
+                cta: 'Upgrade Pro',
+                featured: true
+            },
+            {
+                name: 'Enterprise',
+                price: 'Custom',
+                period: 'Quote',
+                desc: 'Untuk large corporation',
+                features: [
+                    'Akses Unlimited Produk',
+                    '24/7 Dedicated Support',
+                    'Unlimited Konsultasi',
+                    'Full Custom Development',
+                    'Dedicated Account Manager',
+                    'SLA Guarantee 99.99%'
+                ],
+                cta: 'Kontak Sales'
+            }
+        ];
+
+        // Testimonials Data
+        const testimonials = [
+            {
+                name: 'Rinto Harahap',
+                role: 'CEO, PT. Mitra Jaya Indonesia',
+                stars: '⭐⭐⭐⭐⭐',
+                text: 'Nexora membantu kami implement ERP dalam 4 bulan. Tim mereka sangat profesional dan responsif. ROI kami tercapai dalam 6 bulan pertama.'
+            },
+            {
+                name: 'Dewi Sartika',
+                role: 'CFO, Bank Digital Nusantara',
+                stars: '⭐⭐⭐⭐⭐',
+                text: 'Sistem governance yang Nexora bangun memberikan visibilitas penuh atas operasi kami. Data quality meningkat drastis dan compliance risk berkurang.'
+            },
+            {
+                name: 'Ahmad Sudiro',
+                role: 'VP Operations, Logistik Global Indonesia',
+                stars: '⭐⭐⭐⭐⭐',
+                text: 'Dashboard real-time dari Nexora mengubah cara kami membuat keputusan. Efficiency meningkat 35% dalam 6 bulan pertama.'
+            },
+            {
+                name: 'Susi Wijaya',
+                role: 'CHRO, Manufaktur Teknologi Indonesia',
+                stars: '⭐⭐⭐⭐⭐',
+                text: 'Mahya HRIS memberikan kemudahan dalam mengelola 2000+ karyawan. System ini sangat user-friendly dan support team Nexora luar biasa responsif.'
+            },
+            {
+                name: 'Bambang Sutrisno',
+                role: 'Head of IT, Retail Chain Indonesia',
+                stars: '⭐⭐⭐⭐⭐',
+                text: 'Implementasi marketplace platform Nexora meningkatkan revenue kami 40% dalam tahun pertama. Great partnership!'
+            },
+            {
+                name: 'Maria Gunawan',
+                role: 'COO, Healthcare Network',
+                stars: '⭐⭐⭐⭐⭐',
+                text: 'HEALTHIX system Nexora revolutionized patient data management di 15 klinik kami. Integration dengan existing system sangat smooth.'
+            }
+        ];
+
+        // Blog Posts Data
+        const blogPosts = [
+            {
+                title: 'Transformasi Digital: Langkah Pertama untuk Bisnis Modern',
+                date: '15 Januari 2024',
+                image: '📱',
+                excerpt: 'Panduan lengkap untuk memulai perjalanan transformasi digital organisasi Anda.'
+            },
+            {
+                title: 'ERP vs Custom System: Mana yang Tepat untuk Bisnis Anda?',
+                date: '10 Januari 2024',
+                image: '⚙️',
+                excerpt: 'Analisis mendalam tentang kelebihan dan kekurangan ERP standard vs sistem custom.'
+            },
+            {
+                title: '5 Tren Data Analytics yang Harus Diwaspadai Tahun 2024',
+                date: '5 Januari 2024',
+                image: '📊',
+                excerpt: 'Perkembangan terbaru dalam data analytics dan bagaimana memanfaatkannya untuk bisnis.'
+            },
+            {
+                title: 'Cloud Migration: Risiko dan Strategi Mitigasi',
+                date: '28 Desember 2023',
+                image: '☁️',
+                excerpt: 'Memahami risiko cloud migration dan bagaimana meminimalkannya dengan planning yang tepat.'
+            },
+            {
+                title: 'AI dalam Enterprise Software: Peluang dan Tantangan',
+                date: '20 Desember 2023',
+                image: '🤖',
+                excerpt: 'Eksplorasi peran AI dalam transformasi enterprise software di era digital.'
+            },
+            {
+                title: 'Cybersecurity Best Practices untuk Enterprise',
+                date: '15 Desember 2023',
+                image: '🔐',
+                excerpt: 'Panduan keamanan cyber terbaik untuk melindungi aset digital perusahaan Anda.'
+            }
+        ];
+
+        // Render Products
+        function renderProducts() {
+            ['A', 'B', 'C', 'D'].forEach(cat => {
+                const grid = document.getElementById(`productsGrid-${cat}`);
+                grid.innerHTML = products[cat].map(p => `
+                    <div class="product-card" onclick="showProductDetail('${p.name}', '${p.category}', '${p.desc}', '${p.icon}')">
+                        <div class="product-icon">${p.icon}</div>
+                        <h3>${p.name}</h3>
+                        <p class="category">${p.category}</p>
+                        <p>${p.desc}</p>
+                        <div class="product-tags">
+                            <span class="tag">SaaS</span>
+                            <span class="tag">Enterprise</span>
+                        </div>
+                    </div>
+                `).join('');
+            });
+        }
+
+        // Render Pricing
+        function renderPricing() {
+            const grid = document.getElementById('pricingGrid');
+            grid.innerHTML = pricingPlans.map(p => `
+                <div class="pricing-card ${p.featured ? 'featured' : ''}">
+                    ${p.featured ? '<div class="badge">Most Popular</div>' : ''}
+                    <h3>${p.name}</h3>
+                    <div class="price">${p.price}</div>
+                    <p style="color: var(--text-secondary); font-size: 13px;">${p.period}</p>
+                    <p style="margin: 1rem 0; color: var(--text-secondary); font-size: 13px;">${p.desc}</p>
+                    <ul class="pricing-features">
+                        ${p.features.map(f => `<li>${f}</li>`).join('')}
+                    </ul>
+                    <button class="btn-primary" style="width: 100%;" onclick="showSection('contact')">${p.cta}</button>
+                </div>
+            `).join('');
+        }
+
+        // Render Testimonials
+        function renderTestimonials() {
+            const grid = document.getElementById('testimonialsGrid');
+            grid.innerHTML = testimonials.map(t => `
+                <div class="testimonial-card">
+                    <div class="stars">${t.stars}</div>
+                    <p>"${t.text}"</p>
+                    <div class="testimonial-author">${t.name}</div>
+                    <div class="testimonial-role">${t.role}</div>
+                </div>
+            `).join('');
+        }
+
+        // Render Blog
+        function renderBlog() {
+            const grid = document.getElementById('blogGrid');
+            grid.innerHTML = blogPosts.map(b => `
+                <div class="blog-card">
+                    <div class="blog-image">${b.image}</div>
+                    <div class="blog-content">
+                        <div class="blog-date">${b.date}</div>
+                        <h3>${b.title}</h3>
+                        <p>${b.excerpt}</p>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Filter Products
+        function filterProducts() {
+            const search = document.getElementById('searchInput').value.toLowerCase();
+            const category = document.getElementById('categoryFilter').value;
+
+            ['A', 'B', 'C', 'D'].forEach(cat => {
+                const cards = document.querySelectorAll(`#productsGrid-${cat} .product-card`);
+                cards.forEach(card => {
+                    const name = card.querySelector('h3').textContent.toLowerCase();
+                    const cat_name = card.querySelector('.category').textContent;
+
+                    const matchSearch = name.includes(search);
+                    const matchCategory = !category || cat_name.includes(category);
+
+                    card.style.display = (matchSearch && matchCategory) ? 'block' : 'none';
+                });
+            });
+        }
+
+        // Show Product Detail
+        function showProductDetail(name, category, desc, icon) {
+            const modal = document.getElementById('productModal');
+            const body = document.getElementById('modalBody');
+            body.innerHTML = `
+                <div style="text-align: center; margin-bottom: 2rem;">
+                    <div style="font-size: 48px; margin-bottom: 1rem;">${icon}</div>
+                    <h2 style="color: var(--primary); margin-bottom: 0.5rem;">${name}</h2>
+                    <p style="color: var(--secondary); font-weight: 600;">${category}</p>
+                </div>
+                <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 2rem;">${desc}</p>
+                <div style="background: var(--light); padding: 1.5rem; border-radius: 8px; margin-bottom: 2rem;">
+                    <h3 style="font-size: 16px; font-weight: 700; margin-bottom: 1rem;">Fitur Utama:</h3>
+                    <ul style="margin-left: 1.5rem; color: var(--text-secondary); line-height: 1.8;">
+                        <li>✓ Integration dengan sistem existing Anda</li>
+                        <li>✓ Scalable dan dapat dikustomisasi</li>
+                        <li>✓ Support & maintenance terjamin</li>
+                        <li>✓ Training & onboarding lengkap</li>
+                    </ul>
+                </div>
+                <button class="btn-primary" style="width: 100%;" onclick="showSection('contact'); closeModal();">Minta Konsultasi Gratis</button>
+            `;
+            modal.classList.add('active');
+        }
+
+        // Close Modal
+        function closeModal() {
+            document.getElementById('productModal').classList.remove('active');
+        }
+
+        // Show Section
+        function showSection(section) {
+            // Hide all sections
+            document.querySelectorAll('section').forEach(s => s.classList.add('hidden'));
+            
+            // Show selected section
+            const el = document.getElementById(section);
+            if (el) el.classList.remove('hidden');
+            
+            // Scroll to top
+            window.scrollTo(0, 0);
+            
+            // Show search section only on products
+            const searchSection = document.getElementById('search-section');
+            if (section === 'products' || section === 'home') {
+                searchSection.classList.remove('hidden');
+            } else {
+                searchSection.classList.add('hidden');
+            }
+        }
+
+        // Submit Form
+        function submitForm(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+
+            // Simple validation
+            if (!name || !email || !phone) {
+                showAlert('Mohon isi semua field yang diperlukan', 'error');
+                return;
+            }
+
+            // Show success message
+            showAlert('Terima kasih! Pesan Anda telah terkirim. Kami akan menghubungi Anda segera.', 'success');
+            
+            // Reset form
+            document.getElementById('contactForm').reset();
+
+            // Track event in Google Analytics
+            if (typeof gtag !== 'undefined') {
+                gtag('event', 'form_submission', {
+                    'email': email
+                });
+            }
+        }
+
+        // Show Alert
+        function showAlert(msg, type) {
+            const container = document.getElementById('alertContainer');
+            const alert = document.createElement('div');
+            alert.className = `alert alert-${type}`;
+            alert.textContent = msg;
+            container.appendChild(alert);
+
+            setTimeout(() => alert.remove(), 5000);
+        }
+
+        // Initialize
+        function init() {
+            renderProducts();
+            renderPricing();
+            renderTestimonials();
+            renderBlog();
+            showSection('home');
+        }
+
+        // Run on load
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', init);
+        } else {
+            init();
+        }
+
+        // Close modal when clicking outside
+        document.getElementById('productModal').addEventListener('click', (e) => {
+            if (e.target.id === 'productModal') closeModal();
+        });
+    </script>
+</body>
+</html>
